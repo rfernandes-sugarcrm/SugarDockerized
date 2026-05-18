@@ -62,7 +62,7 @@ services:
             - node.name=sugar1
             - cluster.name=sugarcrm25
             - discovery.type=single-node
-            - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+            - "ES_JAVA_OPTS=-Xms512m -Xmx512m -XX:-UseContainerSupport"
             - xpack.security.enabled=false
         ulimits:
             memlock:
